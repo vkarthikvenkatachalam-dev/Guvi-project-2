@@ -1,0 +1,53 @@
+# =============================================================================
+# config.yaml — Central configuration for OrangeHRM pytest-BDD test suite
+# All environment-specific settings live here.
+# Sensitive values (passwords) should be overridden via .env in production.
+# =============================================================================
+
+application:
+  base_url: "https://opensource-demo.orangehrmlive.com"
+  login_path: "/web/index.php/auth/login"
+
+credentials:
+  admin_username: "Admin"
+  admin_password: "admin123"
+
+browser:
+  name: "edge"           # Options: chrome | firefox
+  headless: false
+  window_size: "1920,1080"
+  implicit_wait: 10        # seconds
+  explicit_wait: 20        # seconds
+
+data_files:
+  excel: "data/login_data_new.xlsx"
+  csv: "data/login_data.csv"
+
+reporting:
+  html_report: "reports/report.html"
+  log_file: "logs/test_run.log"
+  screenshot_dir: "reports/screenshots"
+
+test_users:
+  new_user:
+    username: "Ravi@123458"
+    password: "Test@1234!"
+    role: "ESS"
+    employee_name: "Ravi M B"
+    status: "Enabled"
+
+leave:
+  employee_name: "Russel  Hamilton"
+  leave_type: "CAN - FMLA"
+  from_date: "2026-26-03"    # yyyy-dd-mm format
+  to_date: "2026-26-03"      # yyyy-dd-mm format
+  comment: "assign leave"
+
+claim:
+  event: "Travel Allowance"
+  currency: "Euro"
+  remarks: "Automated BDD test claim submission"
+
+  browser:
+    implicit_wait: 15   # ← increase
+    explicit_wait: 30   # ← increase

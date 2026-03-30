@@ -1,0 +1,1 @@
+{"uuid": "c7dff95c-54ad-4cca-a4fc-7aeb8439145c", "befores": [{"name": "pytestbdd_stepdef_when_the user assigns leave to employee \"{employee}\" with leave type \"{leave_type}\" from \"{from_date}\" to \"{to_date}\"", "status": "passed", "start": 1774844476157, "stop": 1774844476157}], "start": 1774844476157, "stop": 1774844494696}

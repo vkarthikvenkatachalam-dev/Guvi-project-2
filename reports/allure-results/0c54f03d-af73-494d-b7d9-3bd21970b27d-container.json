@@ -1,0 +1,1 @@
+{"uuid": "2621f7a9-7857-41ad-a848-1a9e7a1bbb5c", "befores": [{"name": "pytestbdd_stepdef_when_the user submits a claim with event \"{event}\" and currency \"{currency}\"", "status": "passed", "start": 1774844404660, "stop": 1774844404660}], "start": 1774844404660, "stop": 1774844410031}

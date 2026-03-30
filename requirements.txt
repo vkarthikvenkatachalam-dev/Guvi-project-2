@@ -1,0 +1,6 @@
+selenium
+pytest-bdd
+allure-pytest
+allure-python-commons
+webdriver-manager
+the-new-hotness

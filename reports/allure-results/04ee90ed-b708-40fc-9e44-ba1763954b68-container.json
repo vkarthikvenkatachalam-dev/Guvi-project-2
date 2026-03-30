@@ -1,0 +1,1 @@
+{"uuid": "eaf24b65-f1ec-4151-b84c-1c6271a5fa24", "befores": [{"name": "pytestbdd_stepdef_when_the user creates a new user with role \"{role}\" and username \"{username}\" and password \"{password}\"", "status": "passed", "start": 1774845182757, "stop": 1774845182757}], "start": 1774845182757, "stop": 1774845197697}

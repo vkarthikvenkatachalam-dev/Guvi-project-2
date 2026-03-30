@@ -1,0 +1,6 @@
+sno,test_case_id,user_name,password,expected_result
+1,TC001,Admin,admin123,success
+2,TC002,user1,user1@123,failure
+3,TC003,user2,user2@123,failure
+4,TC004,user3,user3@123,failure
+5,TC005,wrong_user,wrong_pass,failure
